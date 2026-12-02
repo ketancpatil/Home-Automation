@@ -1,0 +1,27 @@
+Reference,Qty,Value,DNP,Footprint,Datasheet,Links,Cost Per Components,Cost Per Device
+"C1,C4",2,22uF,,Capacitor_SMD:C_0603_1608Metric,,https://robu.in/product/lmk107bbj226ma-t-taiyo-yuden-cap-22uf-10v-mlcc-0603/,10,20
+"C2,C3,C7,C8,C9",5,1uF,,Capacitor_SMD:C_0603_1608Metric,,https://robu.in/product/gcm188r71c105ka64j-murata-electronics-16v-1uf-x7r-%c2%b110-0603-multilayer-ceramic-capacitors-mlcc-smd-smt-rohs/,3.36,16.8
+"C5,C6,C10",3,100nF,,Capacitor_SMD:C_0603_1608Metric,,https://robu.in/product/cc0603jrx7r7bb104-yageo-16v-100nf-x7r-%c2%b15-0603-multilayer-ceramic-capacitors-mlcc-smd-smt-rohs/,3,9
+C11,1,100nF 325 ACV,,Capacitor_THT:C_Rect_L13.0mm_W6.0mm_P10.00mm_FKS3_FKP3_MKS4,,https://sharvielectronics.com/product/0-1uf-310vac-10-tolerance-metallized-polypropylene-film-capacitor-x2-104k-310v-10mm-10mm-pitch/,6.45,6.45
+C12,1,470uF,,Capacitor_THT:CP_Radial_D12.5mm_P5.00mm,,https://robu.in/product/16yxf470mffc10x12-5-rubycon-470uf-16v-160m%cf%89100khz-%c2%b120-580ma100khz-plugind10xl12-5mm-aluminum-electrolytic-capacitors-leaded-rohs/,19,19
+"C13,C14",2,100nF,,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,,https://sharvielectronics.com/product/470pf-0-47nf-2kv-high-voltage-ceramic-disc-capacitor-%c2%b110-tolerance-5mm-pitch/,1.75,3.5
+"D1,D2,D3,D4",4,1N4148WS,,Diode_SMD:D_SOD-323_HandSoldering,https://www.vishay.com/docs/85751/1n4148ws.pdf,https://robu.in/product/1n4148ws-e3-18-vishay-1n4148ws-e3-18-small-signal-diode-single-100-v-150-ma-1-2-v-4-ns-350-ma/,3.08,12.32
+D5,1,LED,,LED_THT:LED_D3.0mm,,https://robu.in/product/xl-302surd-xinglight-20ma-1000mcd-red-lens-620nm630nm-20%e2%84%8385%e2%84%83-red-35-3mm-round-bulb-50mw-2-2v-plugind3mm-led-indication-discrete-rohs/,2.64,2.64
+J1,1,Conn_01x06_Socket,,Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical,,,,0
+J2,1,Screw_Terminal_01x08,,TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-08P_1x08_P5.00mm,,https://robu.in/product/xy128vc-5-0-xinya-4-pin-screw-terminal-blockgreen/,23,46
+J3,1,Screw_Terminal_01x04,,TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-04P_1x04_P5.00mm,,https://robu.in/product/xy128vc-5-0-xinya-4-pin-screw-terminal-blockgreen/,23,23
+"K1,K2,K3,K4",4,HF46F_005-HS1,,HF46F_005-HS1:RELAY_HF46F_005-HS1,https://s3.amazonaws.com/snapeda/datasheet/HF46F/005-HS1_Hongfa.pdf,https://robu.in/product/hf46f-024-hs1t-hf-24v-5a-1-form-a-1a-spst-no-plugin7x20-5mm-power-relays-rohs/,85,340
+"Q1,Q2,Q3,Q4",4,MMBT2222A,,Package_TO_SOT_SMD:SOT-23,https://assets.nexperia.com/documents/data-sheet/MMBT2222A.pdf,https://robu.in/product/mmbt2222a215-nexperia-40v-250mw-100150ma10v-600ma-npn-sot-23-bipolar-bjt-rohs/,2.72,10.88
+"R1,R2,R5,R6,R13,R14,R15,R16",8,100K,,Resistor_SMD:R_1206_3216Metric,,https://robu.in/product/ac1206fr-07100kl-yageo-res-thick-film-1206-100k-ohm-1-0-25w1-4w-%c2%b1100ppm-c-pad-smd-t-r-automotive-aec-q200/,1.18,9.44
+"R3,R4,R17,R18",4,1K,,Resistor_SMD:R_0603_1608Metric,,https://robu.in/product/rc0603fr-071kl-yageo-res-thick-film-0603-1k-ohm-1-0-1w1-10w-%c2%b1100ppm-c-pad-smd-t-r/,0.23,0.92
+"R7,R8,R9,R10,R19,R20,R21,R22",8,4.7K,,Resistor_SMD:R_0603_1608Metric,,https://robu.in/product/rc0603fr-074k7p-yageo-100mw-thick-film-resistors-%c2%b11-%c2%b1100ppm-%e2%84%83-4-7k%cf%89-0603-chip-resistor-surface-mount-rohs/,0.5,4
+"R11,R12,R23,R24",4,10k,,Resistor_SMD:R_0603_1608Metric,,https://robu.in/product/rc0603fr-0710kl-yageo-res-thick-film-0603-10k-ohm-1-0-1w1-10w-%c2%b1100ppm-c-pad-smd-t-r/,0.24,0.96
+R25,1,330,,Resistor_SMD:R_0603_1608Metric,,https://robu.in/product/rc0603jr-07330rl-yageo-res-thick-film-0603-330-ohm-5-0-1w1-10w-%c2%b1100ppm-c-pad-smd-t-r/,0.25,0.25
+"SW1,SW2",2,SW_Push,,Button_Switch_SMD:SW_SPST_FSMSM,,https://robu.in/product/362-5mm-tactile-push-button-switch-20pcs/,2.3,4.6
+U1,1,LD1117S33TR_SOT223,,Package_TO_SOT_SMD:SOT-223-3_TabPin2,http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/CD00000544.pdf,https://robu.in/product/ld1117s33ctr-stmicroelectronics-75db120hz-800ma-fixed-3-3v-positive-electrode-15v-sot-223-4-voltage-regulators-linear-low-drop-out-ldo-regulators-rohs/,25,25
+"U2,U3,U4,U5",4,LTV-817S,,Package_DIP:SMDIP-4_W9.53mm,http://www.us.liteon.com/downloads/LTV-817-827-847.PDF,https://robu.in/product/ltv-814s-ta1-lite-on-35v-5kv-50ma-100mv20ma1ma-1-1-2v-smd-4p-transistor-photovoltaic-output-optoisolators-rohs/,21,84
+U6,1,ESP32-C3-WROOM-02,,RF_Module:ESP32-C3-WROOM-02,https://www.espressif.com/sites/default/files/documentation/esp32-c3-wroom-02_datasheet_en.pdf,https://robu.in/product/espressif-esp32-c3-wroom-02-n4-module/,269,269
+U7,1,HLK-5M05,,Converter_ACDC:Converter_ACDC_Hi-Link_HLK-5Mxx,http://h.hlktech.com/download/ACDC%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%975W%E7%B3%BB%E5%88%97/1/%E6%B5%B7%E5%87%8C%E7%A7%915W%E7%B3%BB%E5%88%97%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%97%E8%A7%84%E6%A0%BC%E4%B9%A6V2.8.pdf,https://robu.in/product/hlk-5m05-5v-5w-switch-power-supply-module/,307,307
+,,,,,,,,
+,,,,,,,Cost Per Device,1214.76
+,,,,,,,Cost for 5 Device,6073.8

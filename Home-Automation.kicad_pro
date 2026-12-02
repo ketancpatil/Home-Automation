@@ -558,7 +558,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "BOM\\Home-Automation.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -792,7 +792,7 @@
         "uuid": "42484c66-2551-468e-afff-f95bed213ed7"
       }
     ],
-    "used_designators": "#PWR1-34,C1-14,C201-204,CON1,CON401,D1-5,D201-204,J1-5,K1-4,Q1-4,Q101-104,R1-25,R101-108,R201-212,RL101-104,RV1,SW1-2,U1-8,U201-204",
+    "used_designators": "#PWR1-34,C1-15,C201-204,CON1,CON401,D1-5,D201-204,J1-5,K1-4,Q1-4,Q101-104,R1-25,R101-108,R201-212,RL101-104,RV1,SW1-2,U1-8,U201-204",
     "variants": []
   },
   "sheets": [

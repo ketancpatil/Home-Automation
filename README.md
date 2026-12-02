@@ -128,18 +128,34 @@ Use a 3.3V USB-UART adapter on header **J1** (3V3, GND, Tx, Rx, EN, IO9). **Main
 
 ## 7. 3D view and layout
 
-<!--
-Add a picture of the board here:
-KiCad PCB Editor > View > 3D Viewer > File > Export > "Render Current View" and save as images/pcb-3d.png
-Then uncomment the line below.
--->
-<!-- ![PCB 3D view](images/pcb-3d.png) -->
+Board size is about **86 mm x 58 mm**. These pictures are rendered from the Gerber files (the same files the PCB factory gets), so what you see is the real board: green solder mask, gold pads, white silkscreen and drill holes.
+
+| Top view | Bottom view |
+|---|---|
+| ![PCB top view](images/pcb-top.png) | ![PCB bottom view](images/pcb-bottom.png) |
+
+Top side: ESP32 module, HLK power module, relays, terminals, optocouplers. Bottom side: relay driver transistors, resistors and diodes (SMD parts).
 
 PCB source is in `Home-Automation.kicad_pcb`. Gerber files for manufacturing are in `Gerber/`.
 
 ---
 
-## 8. Roadmap
+## 8. Bill of materials (BOM)
+
+**The BOM is up to date** and matches the latest schematic and PCB. It is in the `BOM/` folder:
+
+| File | What |
+|---|---|
+| `BOM/Home-Automation.csv` | Clean BOM exported from KiCad (references, values, footprints) |
+| `BOM/Home-Automation - Cost.csv` | Same BOM with shop links and prices |
+
+Rough cost from the shop links (INR): about **Rs 1215 for one board** and about **Rs 6074 for five boards**.
+The big items are the ESP32-C3 module, the HLK-5M05 power module and the 4 relays.
+Prices change, so check the links before ordering.
+
+---
+
+## 9. Roadmap
 
 - [x] Schematic and PCB layout
 - [x] Gerber files
@@ -157,13 +173,13 @@ PCB source is in `Home-Automation.kicad_pcb`. Gerber files for manufacturing are
 | `Home-Automation.kicad_sch` | Schematic |
 | `Home-Automation.kicad_pcb` | PCB layout |
 | `Home-Automation.pdf` | Schematic PDF |
-| `Home-Automation.csv` | Bill of materials |
+| `BOM/` | Bill of materials (plain and with costs) |
 | `Gerber/` | Files to send to the PCB manufacturer |
 | `images/` | Animated diagrams used in this README |
 
 ---
 
-## 9. More diagrams (Mermaid)
+## 10. More diagrams (Mermaid)
 
 ### Signal journey: wall switch to lamp
 
