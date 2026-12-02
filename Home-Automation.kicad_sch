@@ -5,9 +5,10 @@
 	(uuid "42484c66-2551-468e-afff-f95bed213ed7")
 	(paper "A3")
 	(title_block
-		(title "Rutvikraj Patil")
+		(title "Home-Automation")
 		(date "2026-12-01")
 		(company "Urjacore Pvt Ltd")
+		(comment 1 "Rutvikraj Patil/Ketan Patil")
 	)
 	(lib_symbols
 		(symbol "Connector:Conn_01x06_Socket"
@@ -1838,6 +1839,207 @@
 					(at 0 -3.81 90)
 					(length 2.794)
 					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5071,10 +5273,30 @@
 		)
 		(uuid "5733b4d7-5b1f-4d16-901f-4443e94ab0d8")
 	)
+	(text_box "LED"
+		(exclude_from_sim no)
+		(at 246.38 101.6 0)
+		(size 12.7 38.1)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7f9de63c-eef3-40f8-8364-0c373fea4b46")
+	)
 	(text_box "MCU"
 		(exclude_from_sim no)
-		(at 279.4 78.74 0)
-		(size 81.28 88.9)
+		(at 274.32 78.74 0)
+		(size 86.36 88.9)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -5384,6 +5606,12 @@
 		(uuid "c15709d0-b0fe-427e-b023-03bfe483c66b")
 	)
 	(junction
+		(at 285.75 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8212931-1226-40df-b7d5-ad3ebe91811f")
+	)
+	(junction
 		(at 346.71 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5488,16 +5716,6 @@
 			(type default)
 		)
 		(uuid "0586ccd2-b312-46ae-91f3-c70cde1bc97c")
-	)
-	(wire
-		(pts
-			(xy 285.75 118.11) (xy 285.75 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05d8c596-c91e-4f3f-81d5-4854a251eeec")
 	)
 	(wire
 		(pts
@@ -6151,6 +6369,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 109.22) (xy 251.46 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5081bd8a-0fcf-4376-8fac-2150b29f1b8d")
+	)
+	(wire
+		(pts
 			(xy 165.1 110.49) (xy 168.91 110.49)
 		)
 		(stroke
@@ -6361,6 +6589,16 @@
 	)
 	(wire
 		(pts
+			(xy 285.75 127) (xy 285.75 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c2d785f-a9a7-4f62-82be-e754edc8ce7f")
+	)
+	(wire
+		(pts
 			(xy 322.58 157.48) (xy 322.58 160.02)
 		)
 		(stroke
@@ -6408,6 +6646,16 @@
 			(type default)
 		)
 		(uuid "6f148d63-4d6e-434c-86c1-1831d8ebd22c")
+	)
+	(wire
+		(pts
+			(xy 280.67 127) (xy 285.75 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f7f31d3-79ad-4f1a-b13e-a3167828ee89")
 	)
 	(wire
 		(pts
@@ -6558,6 +6806,16 @@
 			(type default)
 		)
 		(uuid "7ddbb812-63c5-4718-ad0a-d913cb8ceda8")
+	)
+	(wire
+		(pts
+			(xy 251.46 128.27) (xy 251.46 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ef5a7a6-6dd6-4bb4-83c6-365595b9dea8")
 	)
 	(wire
 		(pts
@@ -6781,6 +7039,16 @@
 	)
 	(wire
 		(pts
+			(xy 251.46 118.11) (xy 251.46 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ea2a0cd-9f3c-4da6-9a33-7826d30060e3")
+	)
+	(wire
+		(pts
 			(xy 153.67 264.16) (xy 153.67 265.43)
 		)
 		(stroke
@@ -6868,6 +7136,16 @@
 			(type default)
 		)
 		(uuid "b07c1e99-b53e-439b-8d14-34b2c58830b6")
+	)
+	(wire
+		(pts
+			(xy 285.75 115.57) (xy 285.75 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b17d72a6-761b-45d4-bc78-f3c425c7cde2")
 	)
 	(wire
 		(pts
@@ -8259,6 +8537,30 @@
 			)
 		)
 	)
+	(global_label "LED"
+		(shape input)
+		(at 251.46 130.81 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8469ead2-8fc5-4376-ba0e-5ffbb8e03156")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.46 137.2423 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "Phase"
 		(shape input)
 		(at 326.39 36.83 180)
@@ -8304,6 +8606,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "LED"
+		(shape input)
+		(at 280.67 127 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aab6454a-ebbf-4163-a7c0-9089559437a2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.2377 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -9372,6 +9698,199 @@
 			(project "Home-Automation"
 				(path "/42484c66-2551-468e-afff-f95bed213ed7"
 					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 251.46 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1234d879-afe7-443f-ae28-68bd6a71d209")
+		(property "Reference" "#PWR033"
+			(at 251.46 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 251.46 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 251.46 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2c3d2238-4a33-4ccf-8057-777c718b85af")
+		)
+		(instances
+			(project "Home-Automation"
+				(path "/42484c66-2551-468e-afff-f95bed213ed7"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 251.46 114.3 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "130fea3a-42d5-458d-a514-770743a03670")
+		(property "Reference" "R25"
+			(at 254 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "330"
+			(at 254 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 249.682 114.3 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 251.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 251.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 251.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 251.46 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "13d606b8-f0a4-4480-b9e8-337d36a348d7")
+		)
+		(pin "1"
+			(uuid "66186dfc-0e18-48f4-ab5b-6e450459b997")
+		)
+		(instances
+			(project "Home-Automation"
+				(path "/42484c66-2551-468e-afff-f95bed213ed7"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -13113,7 +13632,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 285.75 123.19 0)
+		(at 285.75 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13124,7 +13643,7 @@
 		(fields_autoplaced yes)
 		(uuid "5f66785d-33d3-47c7-a342-3b57a39aefe4")
 		(property "Reference" "R23"
-			(at 288.29 121.9199 0)
+			(at 288.29 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13135,7 +13654,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 288.29 124.4599 0)
+			(at 288.29 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13146,7 +13665,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 283.972 123.19 90)
+			(at 283.972 121.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13157,7 +13676,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 285.75 123.19 0)
+			(at 285.75 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13168,7 +13687,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 285.75 123.19 0)
+			(at 285.75 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13179,7 +13698,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 285.75 123.19 0)
+			(at 285.75 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13190,7 +13709,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 285.75 123.19 0)
+			(at 285.75 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13201,7 +13720,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 285.75 123.19 0)
+			(at 285.75 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13456,7 +13975,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 285.75 118.11 0)
+		(at 285.75 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13467,7 +13986,7 @@
 		(fields_autoplaced yes)
 		(uuid "62f9e736-00af-46ce-bc99-41dd55bcaa33")
 		(property "Reference" "#PWR024"
-			(at 285.75 121.92 0)
+			(at 285.75 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13478,7 +13997,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 285.75 113.03 0)
+			(at 285.75 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13488,7 +14007,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 285.75 118.11 0)
+			(at 285.75 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13499,7 +14018,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 285.75 118.11 0)
+			(at 285.75 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13510,7 +14029,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 285.75 118.11 0)
+			(at 285.75 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16484,6 +17003,99 @@
 			(project "Home-Automation"
 				(path "/42484c66-2551-468e-afff-f95bed213ed7"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 251.46 124.46 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b9d07cee-3500-43a2-bd3d-792644e7e32a")
+		(property "Reference" "D5"
+			(at 255.27 124.7774 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 255.27 127.3174 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D3.0mm"
+			(at 251.46 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 251.46 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 251.46 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ca7b59b0-1ca6-487e-8ebf-2ee7e52ddcbf")
+		)
+		(pin "2"
+			(uuid "107fa190-10dc-4222-8292-90d237efe07f")
+		)
+		(instances
+			(project "Home-Automation"
+				(path "/42484c66-2551-468e-afff-f95bed213ed7"
+					(reference "D5")
 					(unit 1)
 				)
 			)
