@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" font-family="Segoe UI, Arial, sans-serif">
+<style>
+.f{stroke-dasharray:9 6;animation:d 0.9s linear infinite;fill:none;stroke-width:4;stroke-linecap:round}
+@keyframes d{to{stroke-dashoffset:-15}}
+.b{fill:#f6f8fa;stroke:#57606a;stroke-width:1.5}
+.t{font-size:15px;font-weight:600;fill:#24292f;text-anchor:middle}
+.s{font-size:12px;fill:#57606a;text-anchor:middle}
+.l{font-size:13px;font-weight:700;text-anchor:middle}
+@keyframes p{0%,100%{opacity:.35}50%{opacity:1}}
+.pulse{animation:p 1.6s ease-in-out infinite}
+</style>
+<rect width="900" height="320" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<text x="450" y="34" class="t" style="font-size:18px">Power flow: from the wall socket to the MCU</text>
+<rect class="b" x="20" y="100" width="130" height="80" rx="10" fill="#ffebe9" stroke="#cf222e"/>
+<text class="t" x="85" y="136">230V AC</text><text class="s" x="85" y="158">Phase + Neutral</text>
+<rect class="b" x="205" y="100" width="150" height="80" rx="10"/>
+<text class="t" x="280" y="132">Protection</text><text class="s" x="280" y="152">Varistor + X-cap</text><text class="s" x="280" y="168">(RV1, C11)</text>
+<rect class="b" x="410" y="100" width="150" height="80" rx="10" fill="#fff8c5" stroke="#bf8700"/>
+<text class="t" x="485" y="132">HLK-5M05</text><text class="s" x="485" y="152">AC to 5V module</text>
+<rect class="b" x="615" y="100" width="130" height="80" rx="10" fill="#dafbe1" stroke="#1a7f37"/>
+<text class="t" x="680" y="132">LD1117</text><text class="s" x="680" y="152">5V to 3.3V LDO</text>
+<rect class="b" x="790" y="100" width="95" height="80" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+<text class="t" x="837" y="132">ESP32-C3</text><text class="s" x="837" y="152">MCU + LED</text>
+<rect class="b" x="410" y="235" width="150" height="55" rx="10" fill="#fff8c5" stroke="#bf8700"/>
+<text class="t" x="485" y="258">4 Relay coils</text><text class="s" x="485" y="276">driven by 5V</text>
+<path class="f" d="M150 140 H205" stroke="#cf222e"/>
+<path class="f" d="M355 140 H410" stroke="#cf222e"/>
+<path class="f" d="M560 140 H615" stroke="#bf8700"/>
+<path class="f" d="M745 140 H790" stroke="#1a7f37"/>
+<path class="f" d="M485 180 V235" stroke="#bf8700"/>
+<text class="l" x="178" y="128" fill="#cf222e">230V</text>
+<text class="l" x="588" y="128" fill="#bf8700">5V</text>
+<text class="l" x="768" y="128" fill="#1a7f37">3.3V</text>
+<text class="l" x="508" y="212" fill="#bf8700" text-anchor="start">5V</text>
+<text class="s pulse" x="450" y="308">Mains side (dangerous) is on the left. Everything right of the HLK module is low voltage.</text>
+</svg>

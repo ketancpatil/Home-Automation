@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Arial, sans-serif">
+<style>
+.b{fill:#f6f8fa;stroke:#57606a;stroke-width:1.5}
+.t{font-size:15px;font-weight:600;fill:#24292f;text-anchor:middle}
+.s{font-size:12px;fill:#57606a;text-anchor:middle}
+.w{stroke:#57606a;stroke-width:3;fill:none;stroke-linecap:round}
+</style>
+<rect width="900" height="330" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<text x="450" y="34" class="t" style="font-size:18px">How the MCU switches a relay (loops every 6 seconds)</text>
+<rect class="b" x="20" y="110" width="120" height="70" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+<text class="t" x="80" y="140">ESP32 GPIO</text>
+<text class="s" x="80" y="160">RLx_OUT</text>
+<text class="t" x="80" y="205" fill="#cf222e">LOW<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></text>
+<text class="t" x="80" y="205" fill="#1a7f37" opacity="0">HIGH 3.3V<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></text>
+<path class="w" d="M140 145 H185"/>
+<rect class="b" x="185" y="130" width="60" height="30" rx="4"/>
+<text class="s" x="215" y="150">1K</text>
+<path class="w" d="M245 145 H280"/>
+<circle cx="305" cy="145" r="28" class="b" fill="#f6f8fa"><animate attributeName="fill" values="#f6f8fa;#f6f8fa;#fff8c5;#fff8c5;#f6f8fa" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></circle>
+<text class="s" x="305" y="150">Q</text>
+<text class="s" x="250" y="210">MMBT2222A</text>
+<text class="s" x="250" y="226">(switch)</text>
+<path class="w" d="M305 117 V105 H430"/>
+<path class="w" d="M305 173 V260"/>
+<text class="s" x="305" y="278">GND</text>
+<rect class="b" x="430" y="75" width="130" height="60" rx="10"><animate attributeName="fill" values="#f6f8fa;#f6f8fa;#ffd8b5;#ffd8b5;#f6f8fa" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></rect>
+<text class="t" x="495" y="103">Relay coil</text>
+<text class="s" x="495" y="121">5V, ON = magnet</text>
+<path class="w" d="M495 75 V62" stroke="#bf8700"/>
+<text class="s" x="495" y="57" fill="#bf8700" style="font-weight:700">+5V</text>
+<path d="M560 105 H710 V170" stroke="#bf8700" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<text class="s" x="635" y="95">magnetic pull</text>
+<text class="s" x="785" y="150">Relay contact</text>
+<circle cx="660" cy="220" r="6" fill="#24292f"/>
+<circle cx="760" cy="220" r="6" fill="#24292f"/>
+<line x1="660" y1="220" x2="750" y2="190" stroke="#24292f" stroke-width="5" stroke-linecap="round">
+<animateTransform attributeName="transform" type="rotate" values="0 660 220;0 660 220;19 660 220;19 660 220;0 660 220" keyTimes="0;0.16;0.2;0.83;0.87" dur="6s" repeatCount="indefinite"/></line>
+<path class="w" d="M760 220 H794"/>
+<circle cx="820" cy="220" r="26" fill="#eaeef2" stroke="#57606a" stroke-width="2"><animate attributeName="fill" values="#eaeef2;#eaeef2;#ffd33d;#ffd33d;#eaeef2" keyTimes="0;0.16;0.2;0.83;0.87" dur="6s" repeatCount="indefinite"/></circle>
+<text class="s" x="820" y="178">Load (lamp)</text>
+<path class="w" d="M600 220 H654" stroke="#cf222e"/>
+<text class="s" x="610" y="246" fill="#cf222e" style="font-weight:700">230V Phase in</text>
+<path class="w" d="M820 246 V285 H600" stroke="#0969da"/>
+<text class="s" x="710" y="306" fill="#0969da" style="font-weight:700">Neutral back</text>
+</svg>

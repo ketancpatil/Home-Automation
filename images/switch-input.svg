@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" font-family="Segoe UI, Arial, sans-serif">
+<style>
+.b{fill:#f6f8fa;stroke:#57606a;stroke-width:1.5}
+.t{font-size:15px;font-weight:600;fill:#24292f;text-anchor:middle}
+.s{font-size:12px;fill:#57606a;text-anchor:middle}
+.w{stroke:#57606a;stroke-width:3;fill:none;stroke-linecap:round}
+</style>
+<rect width="900" height="330" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<text x="450" y="30" class="t" style="font-size:18px">How the MCU reads a wall switch (loops every 6 seconds)</text>
+<rect class="b" x="20" y="105" width="120" height="80" rx="10" fill="#ffebe9" stroke="#cf222e"/>
+<text class="t" x="80" y="135">Wall switch</text>
+<text class="s" x="80" y="155">230V AC input</text>
+<text class="s" x="80" y="172" font-weight="700">OFF
+<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></text>
+<text class="s" x="80" y="172" font-weight="700" fill="#cf222e" opacity="0">ON
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></text>
+<path class="w" d="M140 145 H185"/>
+<rect class="b" x="185" y="120" width="110" height="50" rx="6"/>
+<text class="t" x="240" y="143">2 x 100K</text>
+<text class="s" x="240" y="160">drop the voltage</text>
+<path class="w" d="M295 145 H345"/>
+<rect class="b" x="345" y="90" width="150" height="130" rx="10" fill="#fff8c5" stroke="#bf8700"/>
+<text class="t" x="420" y="112">LTV-817 opto</text>
+<line x1="420" y1="125" x2="420" y2="210" stroke="#cf222e" stroke-width="2" stroke-dasharray="5 4"/>
+<text class="s" x="380" y="150">LED</text>
+<text class="s" x="460" y="150">light</text>
+<circle cx="380" cy="175" r="10" fill="#eaeef2" stroke="#57606a" stroke-width="2"><animate attributeName="fill" values="#eaeef2;#eaeef2;#ff8182;#ff8182;#eaeef2" keyTimes="0;0.16;0.2;0.83;0.87" dur="6s" repeatCount="indefinite"/></circle>
+<text class="s" x="460" y="180">switch</text>
+<text class="s" x="460" y="196" font-weight="700" opacity="0">
+<tspan>closed</tspan>
+<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.16;0.2;0.83;0.87" dur="6s" repeatCount="indefinite"/></text>
+<text class="s" x="420" y="238" fill="#cf222e" style="font-weight:700">Isolation: no wire between sides</text>
+<path class="w" d="M495 125 H560"/>
+<path class="w" d="M540 55 V125" stroke="#1a7f37"/>
+<rect class="b" x="522" y="68" width="36" height="34" rx="4"/>
+<text class="s" x="540" y="90">4.7K</text>
+<text class="s" x="540" y="50" fill="#1a7f37" style="font-weight:700">3.3V</text>
+<path class="w" d="M495 190 H520 V280" stroke="#57606a"/>
+<text class="s" x="520" y="298">GND</text>
+<rect class="b" x="560" y="95" width="130" height="60" rx="10" fill="#ddf4ff" stroke="#0969da"/>
+<text class="t" x="625" y="122">ESP32 GPIO</text>
+<text class="s" x="625" y="140">SWx_OUT pin</text>
+<text class="t" x="625" y="190" fill="#1a7f37">3.3V = HIGH<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></text>
+<text class="t" x="625" y="190" fill="#cf222e" opacity="0">0V = LOW<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></text>
+<path class="w" d="M690 125 H730"/>
+<rect class="b" x="730" y="95" width="150" height="60" rx="10"/>
+<text class="t" x="805" y="122">Firmware says</text>
+<text class="t" x="805" y="142" fill="#57606a">Switch OFF<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></text>
+<text class="t" x="805" y="142" fill="#cf222e" opacity="0">Switch ON<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></text>
+</svg>
