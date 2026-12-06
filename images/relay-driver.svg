@@ -26,6 +26,7 @@
 <rect class="b" x="430" y="75" width="130" height="60" rx="10"><animate attributeName="fill" values="#f6f8fa;#f6f8fa;#ffd8b5;#ffd8b5;#f6f8fa" keyTimes="0;0.16;0.17;0.83;0.84" dur="6s" repeatCount="indefinite"/></rect>
 <text class="t" x="495" y="103">Relay coil</text>
 <text class="s" x="495" y="121">5V, ON = magnet</text>
+<text class="s" x="495" y="152">+ flyback diode D6-D9 across coil</text>
 <path class="w" d="M495 75 V62" stroke="#bf8700"/>
 <text class="s" x="495" y="57" fill="#bf8700" style="font-weight:700">+5V</text>
 <path d="M560 105 H710 V170" stroke="#bf8700" stroke-width="2" stroke-dasharray="4 4" fill="none"/>

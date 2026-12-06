@@ -1,0 +1,47 @@
+HOME AUTOMATION BOARD - KNOWN ISSUES / NOTES
+Checked: 6 Dec 2026, against PCB saved 11:52 and Gerber export 11:53.
+Coordinates are KiCad PCB X,Y in mm. Board top-left corner = (173.5, 52.5).
+Pictures with the spots circled: images/problems-top.png and images/problems-bottom.png
+(red ring = problem is on that side, white ring = same spot on the other side).
+
+A. CLEARANCE PROBLEMS TO FIX BEFORE ORDERING
+   Rule used: mains (Phase/Neutral) to anything else at least 3 mm; mains to low voltage ideally 6 mm.
+   Only track-to-track was measured. Pads and vias were not. Please run KiCad DRC as well.
+
+ #  Problem                          Layer   X, Y (from corner)         Near          Gap
+ 1  Neutral <-> RL1_OUT              Bottom  185.8, 85.2 (12.3, 32.7)   U5, C8, D4    0.31 mm  <- worst
+    Neutral <-> RL1_OUT              Bottom  188.2, 85.2 (14.7, 32.7)   U5, C8, D4    0.31 mm
+    Neutral <-> RL1_OUT              Bottom  188.5, 84.9                              1.07 mm
+ 2  Neutral <-> SW4_OUT              Top     188.8, 72.8 (15.3, 20.3)   C7, R14, D3   0.89 mm
+    Neutral <-> SW4_OUT              Top     186.1, 72.8                              1.36 mm
+ 3  Neutral <-> SW2_OUT              Top     203.8, 72.5 (30.3, 20.0)   C3, R1, R24   0.80 mm
+    Neutral <-> SW2_OUT              Top     201.5, 72.5                              1.13 mm
+ 4  Neutral <-> SW2_OUT              Bottom  204.2, 73.6 (30.7, 21.1)   R1, C3        1.10 mm
+    Neutral <-> SW2_OUT              Bottom  204.2, 72.5                              1.36 mm
+ 5  Neutral <-> RL2_OUT              Bottom  204.2, 81.2 (30.7, 28.7)   D1, U2, C2    1.28 mm
+    Neutral <-> RL3_OUT              Bottom  204.2, 81.2                              1.68 mm
+ 6  Neutral <-> +5V                  Top     198.6, 89.3 (25.1, 36.8)   D8            1.63 mm
+ 7  Phase   <-> Neutral              Top     254.5, 105.8 (81.0, 53.3)  J2 pin 1      2.76 mm
+    (Phase-Neutral on the bottom layer was fixed on 6 Dec: Phase was moved to the top layer.)
+ In total 23 places are below 3 mm. The list above is the worst of them.
+ Ideas: move the Neutral track away, reroute the signal track, or cut a slot (1 mm) between them.
+
+B. CURRENT CAPACITY (IPC-2221, 1 oz copper, outer layer, 10 C rise; about 35 % more at 20 C rise)
+   Track width   Max current
+   2.0 mm        about 3.9 A
+   1.2 mm        about 2.7 A
+   1.0 mm        about 2.4 A
+   0.8 mm        about 2.0 A
+ - Load tracks are 1.0 mm. Planned load is up to 2 A per channel: OK.
+ - Phase (2.0 mm) and Neutral (main part 2.0 mm): planned 4-5 A in total: just enough, with tinning.
+ - Some Neutral parts are only 1.2 mm (about 2.7 A): bottom X=188.75 Y=72.8..84.65,
+   bottom X=204.2 Y=72.5..81.2, top (190.6,87) to (200.4,87). Widen them if they carry the full Neutral current.
+ - Neutral vias (4 pieces, 1.0/0.5 mm) in parallel: OK for 4-5 A. Load vias (0.8/0.4 mm): marginal for 2 A.
+ - Bottom layer has tinned (solder mask opening) strips on Phase, Neutral and the Loads.
+   Do not let a tinned Phase strip run close to a tinned Neutral strip.
+
+C. OTHER OPEN POINTS
+ - C5 / C6 (100 nF) on EN and BOOT: the BOOT capacitor can disturb the boot-mode level. Consider removing C6.
+ - U2-U5 shop link is an unverified mou.sr link (817S in the BOM, earlier 814S). Check the part number.
+ - If the PCB is changed again, export the Gerbers again and regenerate images/pcb-top.png and images/pcb-bottom.png.
+ - Pictures in README are rendered from the Gerbers of 6 Dec 2026 11:53.

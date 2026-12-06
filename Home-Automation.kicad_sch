@@ -5295,8 +5295,8 @@
 	)
 	(text_box "MCU"
 		(exclude_from_sim no)
-		(at 274.32 78.74 0)
-		(size 86.36 88.9)
+		(at 265.43 78.74 0)
+		(size 95.25 88.9)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
 			(width 0)
@@ -5480,6 +5480,12 @@
 		(uuid "63c8886a-51c1-4eb1-8585-abf778c878a8")
 	)
 	(junction
+		(at 63.5 247.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6436efec-a9f5-4a71-97d7-539d6aa39afe")
+	)
+	(junction
 		(at 90.17 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5516,6 +5522,12 @@
 		(uuid "75c210aa-b9ae-4dec-b98e-c77c31689872")
 	)
 	(junction
+		(at 60.96 208.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77c4dbc7-41f8-46fd-ae7b-0204e0640c4c")
+	)
+	(junction
 		(at 54.61 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5526,6 +5538,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "802559ff-0a39-4beb-aa1d-4f0cc37cd20c")
+	)
+	(junction
+		(at 165.1 257.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "854d74c4-792a-48cd-beab-830abee82551")
 	)
 	(junction
 		(at 331.47 44.45)
@@ -5556,6 +5574,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "972d221b-963e-4c9f-91eb-a71d2048e0af")
+	)
+	(junction
+		(at 163.83 209.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9d18bb47-6b3b-4f67-bab7-dceba412d6ac")
+	)
+	(junction
+		(at 60.96 200.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9eafdb42-8cef-415b-b362-7def99837b42")
+	)
+	(junction
+		(at 165.1 250.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f8699d9-c108-4086-b973-edc036af76b7")
 	)
 	(junction
 		(at 175.26 45.72)
@@ -5606,12 +5642,6 @@
 		(uuid "c15709d0-b0fe-427e-b023-03bfe483c66b")
 	)
 	(junction
-		(at 285.75 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d8212931-1226-40df-b7d5-ad3ebe91811f")
-	)
-	(junction
 		(at 346.71 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5636,6 +5666,18 @@
 		(uuid "eb53671b-0658-404a-aa3c-cf7b42751b0a")
 	)
 	(junction
+		(at 63.5 255.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f4970d79-7cce-48be-b4e2-a75e9f7dba11")
+	)
+	(junction
+		(at 163.83 201.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f59ed439-c28e-4086-be17-ed13f2addb4e")
+	)
+	(junction
 		(at 59.69 270.51)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5652,10 +5694,6 @@
 		(uuid "21dd05f9-c253-40d3-ba16-de8a8a7abe1e")
 	)
 	(no_connect
-		(at 307.34 149.86)
-		(uuid "2fd057fa-cafd-47a4-b2e1-d0fb9fd1c06e")
-	)
-	(no_connect
 		(at 255.27 218.44)
 		(uuid "548fbf78-68d6-4a29-a4a3-a30cbdc2670d")
 	)
@@ -5665,7 +5703,7 @@
 	)
 	(no_connect
 		(at 255.27 208.28)
-		(uuid "bd606f95-dfe4-460e-b516-43e1a2ccea68")
+		(uuid "f69d2ce0-2c46-4fe1-a9be-28fbb415ce60")
 	)
 	(wire
 		(pts
@@ -5749,7 +5787,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 204.47) (xy 162.56 204.47)
+			(xy 170.18 201.93) (xy 163.83 201.93)
 		)
 		(stroke
 			(width 0)
@@ -5916,16 +5954,6 @@
 			(type default)
 		)
 		(uuid "1c6951bb-cf65-45a7-9186-3f8692fc3ab8")
-	)
-	(wire
-		(pts
-			(xy 62.23 250.19) (xy 62.23 241.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ca6ec27-df9f-4260-8e23-563c2a798edb")
 	)
 	(wire
 		(pts
@@ -6189,16 +6217,6 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 252.73) (xy 163.83 245.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fa236cb-2dbf-4263-ba04-31cb874157f0")
-	)
-	(wire
-		(pts
 			(xy 304.8 116.84) (xy 307.34 116.84)
 		)
 		(stroke
@@ -6256,6 +6274,26 @@
 			(type default)
 		)
 		(uuid "433fc01f-c310-42e1-a27d-0a41461ca180")
+	)
+	(wire
+		(pts
+			(xy 170.18 250.19) (xy 170.18 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43de6e5a-5491-40a0-9429-5d9fe44f4eec")
+	)
+	(wire
+		(pts
+			(xy 69.85 247.65) (xy 69.85 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44299e84-5af8-4c3c-b176-2ba29eff3cd2")
 	)
 	(wire
 		(pts
@@ -6419,7 +6457,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 250.19) (xy 62.23 250.19)
+			(xy 69.85 247.65) (xy 63.5 247.65)
 		)
 		(stroke
 			(width 0)
@@ -6499,13 +6537,13 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 204.47) (xy 162.56 196.85)
+			(xy 165.1 250.19) (xy 165.1 245.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "608c8635-459c-4bdd-839b-9431b66541f0")
+		(uuid "6202d66d-c953-493f-9baf-52a42e403386")
 	)
 	(wire
 		(pts
@@ -6549,6 +6587,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 201.93) (xy 170.18 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64c22f2d-f24d-46c0-a856-74b0bd89fadd")
+	)
+	(wire
+		(pts
 			(xy 157.48 160.02) (xy 165.1 160.02)
 		)
 		(stroke
@@ -6589,7 +6637,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 127) (xy 285.75 125.73)
+			(xy 287.02 127) (xy 287.02 125.73)
 		)
 		(stroke
 			(width 0)
@@ -6649,16 +6697,6 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 127) (xy 285.75 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f7f31d3-79ad-4f1a-b13e-a3167828ee89")
-	)
-	(wire
-		(pts
 			(xy 69.85 255.27) (xy 63.5 255.27)
 		)
 		(stroke
@@ -6666,6 +6704,16 @@
 			(type default)
 		)
 		(uuid "6ff5907d-8f08-4d06-b04f-768699f8de86")
+	)
+	(wire
+		(pts
+			(xy 163.83 201.93) (xy 163.83 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70d6973c-62e2-46ab-a5a0-0327991313af")
 	)
 	(wire
 		(pts
@@ -6739,7 +6787,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 203.2) (xy 59.69 196.85)
+			(xy 60.96 200.66) (xy 60.96 195.58)
 		)
 		(stroke
 			(width 0)
@@ -7059,6 +7107,16 @@
 	)
 	(wire
 		(pts
+			(xy 287.02 127) (xy 307.34 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a42ef878-6146-433d-a7f4-1690d536462f")
+	)
+	(wire
+		(pts
 			(xy 303.53 144.78) (xy 307.34 144.78)
 		)
 		(stroke
@@ -7129,7 +7187,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 252.73) (xy 163.83 252.73)
+			(xy 170.18 250.19) (xy 165.1 250.19)
 		)
 		(stroke
 			(width 0)
@@ -7139,7 +7197,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 115.57) (xy 285.75 118.11)
+			(xy 287.02 115.57) (xy 287.02 118.11)
 		)
 		(stroke
 			(width 0)
@@ -7459,6 +7517,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 247.65) (xy 63.5 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d45a00fe-377b-4185-b08d-5ad609013718")
+	)
+	(wire
+		(pts
 			(xy 254 222.25) (xy 254 220.98)
 		)
 		(stroke
@@ -7466,6 +7534,16 @@
 			(type default)
 		)
 		(uuid "d46e8928-86ec-4934-b337-2049728a1375")
+	)
+	(wire
+		(pts
+			(xy 294.64 149.86) (xy 307.34 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d53a5dba-354f-4541-94bd-7cfcc50af0a2")
 	)
 	(wire
 		(pts
@@ -7669,6 +7747,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 200.66) (xy 68.58 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec4d1ade-6ecb-402a-b28a-7f1fbb38bfb2")
+	)
+	(wire
+		(pts
 			(xy 63.5 255.27) (xy 63.5 256.54)
 		)
 		(stroke
@@ -7749,6 +7837,16 @@
 	)
 	(wire
 		(pts
+			(xy 283.21 149.86) (xy 287.02 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6a96c3b-a7c5-453d-b9b2-082d84da9399")
+	)
+	(wire
+		(pts
 			(xy 251.46 210.82) (xy 255.27 210.82)
 		)
 		(stroke
@@ -7799,17 +7897,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 127) (xy 307.34 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fa3ec368-e7cf-415c-84cc-5b281f525692")
-	)
-	(wire
-		(pts
-			(xy 68.58 203.2) (xy 59.69 203.2)
+			(xy 68.58 200.66) (xy 60.96 200.66)
 		)
 		(stroke
 			(width 0)
@@ -8102,6 +8190,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "LED"
+		(shape input)
+		(at 283.21 149.86 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "29fdbba1-026f-40fa-9d26-b1d4722d758f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 276.7777 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -8606,30 +8718,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "LED"
-		(shape input)
-		(at 280.67 127 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "aab6454a-ebbf-4163-a7c0-9089559437a2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.2377 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -11235,6 +11323,142 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148WS")
+		(at 163.83 205.74 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2eaf0c5a-3d6a-4b47-b14f-f7b524e66aba")
+		(property "Reference" "D8"
+			(at 157.48 206.248 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1N4148WS"
+			(at 161.29 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 159.385 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+			(at 163.83 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
+			(at 163.83 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 163.83 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 163.83 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 163.83 205.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 163.83 205.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 163.83 205.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d630e33-8b38-47bd-8c8a-e87ca1dc1b9e")
+		)
+		(pin "2"
+			(uuid "62e9bf18-5067-4556-906c-04ed0ffb5ba2")
+		)
+		(instances
+			(project "Home-Automation"
+				(path "/42484c66-2551-468e-afff-f95bed213ed7"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 157.48 109.22 0)
 		(mirror y)
@@ -11851,6 +12075,142 @@
 		)
 	)
 	(symbol
+		(lib_id "Diode:1N4148WS")
+		(at 63.5 251.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3ca79cb5-cd7e-4d30-ad79-f8fb0f416d41")
+		(property "Reference" "D7"
+			(at 57.15 251.968 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1N4148WS"
+			(at 60.96 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 59.055 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+			(at 63.5 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
+			(at 63.5 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 63.5 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 63.5 251.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 63.5 251.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 63.5 251.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 63.5 251.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a7d4f699-7996-410e-9fc9-687df82ed592")
+		)
+		(pin "2"
+			(uuid "8468247a-29bc-46c9-b045-8e3718d77f28")
+		)
+		(instances
+			(project "Home-Automation"
+				(path "/42484c66-2551-468e-afff-f95bed213ed7"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 48.26 46.99 0)
 		(unit 1)
@@ -12333,7 +12693,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L13.0mm_W8.0mm_P10.00mm_FKS3_FKP3_MKS4"
+		(property "Footprint" "Capacitor_THT:C_Rect_L13.0mm_W6.0mm_P10.00mm_FKS3_FKP3_MKS4"
 			(at 347.6752 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -12936,7 +13296,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 62.23 241.3 0)
+		(at 63.5 241.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12947,7 +13307,7 @@
 		(fields_autoplaced yes)
 		(uuid "51edfa63-8f32-4286-8436-8d2311230c38")
 		(property "Reference" "#PWR06"
-			(at 62.23 245.11 0)
+			(at 63.5 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12958,7 +13318,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 62.23 236.22 0)
+			(at 63.5 236.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12968,7 +13328,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 62.23 241.3 0)
+			(at 63.5 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12979,7 +13339,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 62.23 241.3 0)
+			(at 63.5 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12990,7 +13350,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 62.23 241.3 0)
+			(at 63.5 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13267,7 +13627,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "470pF"
 			(at 344.17 34.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13361,7 +13721,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 162.56 196.85 0)
+		(at 163.83 196.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13372,7 +13732,7 @@
 		(fields_autoplaced yes)
 		(uuid "5a0fd8c7-d987-4f51-8e5a-00e50d78cc0a")
 		(property "Reference" "#PWR018"
-			(at 162.56 200.66 0)
+			(at 163.83 200.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13383,7 +13743,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 162.56 191.77 0)
+			(at 163.83 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13393,7 +13753,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 196.85 0)
+			(at 163.83 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13404,7 +13764,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 196.85 0)
+			(at 163.83 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13415,7 +13775,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 162.56 196.85 0)
+			(at 163.83 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13460,7 +13820,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "470pF"
 			(at 344.17 49.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13632,7 +13992,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 285.75 121.92 0)
+		(at 287.02 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13643,7 +14003,7 @@
 		(fields_autoplaced yes)
 		(uuid "5f66785d-33d3-47c7-a342-3b57a39aefe4")
 		(property "Reference" "R23"
-			(at 288.29 120.6499 0)
+			(at 289.56 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13654,7 +14014,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 288.29 123.1899 0)
+			(at 289.56 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13665,7 +14025,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 283.972 121.92 90)
+			(at 285.242 121.92 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13676,7 +14036,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 285.75 121.92 0)
+			(at 287.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13687,7 +14047,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 285.75 121.92 0)
+			(at 287.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13698,7 +14058,7 @@
 			)
 		)
 		(property "LCSC Part" ""
-			(at 285.75 121.92 0)
+			(at 287.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13709,7 +14069,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 285.75 121.92 0)
+			(at 287.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13720,7 +14080,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 285.75 121.92 0)
+			(at 287.02 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13975,7 +14335,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 285.75 115.57 0)
+		(at 287.02 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13986,7 +14346,7 @@
 		(fields_autoplaced yes)
 		(uuid "62f9e736-00af-46ce-bc99-41dd55bcaa33")
 		(property "Reference" "#PWR024"
-			(at 285.75 119.38 0)
+			(at 287.02 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13997,7 +14357,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 285.75 110.49 0)
+			(at 287.02 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14007,7 +14367,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 285.75 115.57 0)
+			(at 287.02 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14018,7 +14378,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 285.75 115.57 0)
+			(at 287.02 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14029,7 +14389,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 285.75 115.57 0)
+			(at 287.02 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14131,7 +14491,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 59.69 196.85 0)
+		(at 60.96 195.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14142,7 +14502,7 @@
 		(fields_autoplaced yes)
 		(uuid "665f1041-0709-4b8b-bf8a-3387ba82248b")
 		(property "Reference" "#PWR04"
-			(at 59.69 200.66 0)
+			(at 60.96 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14153,7 +14513,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 59.69 191.77 0)
+			(at 60.96 190.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14163,7 +14523,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 196.85 0)
+			(at 60.96 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14174,7 +14534,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 196.85 0)
+			(at 60.96 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14185,7 +14545,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 59.69 196.85 0)
+			(at 60.96 195.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15447,6 +15807,119 @@
 			(project "Home-Automation"
 				(path "/42484c66-2551-468e-afff-f95bed213ed7"
 					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 290.83 149.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a778193-885f-4c33-a7e4-38144feb8e4d")
+		(property "Reference" "R26"
+			(at 290.83 143.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0"
+			(at 290.83 146.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 290.83 151.638 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 290.83 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 290.83 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 290.83 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 290.83 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 290.83 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "06b761f0-e7ea-4a67-ad4a-408bf96f2e2b")
+		)
+		(pin "1"
+			(uuid "f29a15bb-d650-4834-896a-6f41c69dea67")
+		)
+		(instances
+			(project "Home-Automation"
+				(path "/42484c66-2551-468e-afff-f95bed213ed7"
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -16873,6 +17346,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x06_Socket")
+		(at 260.35 213.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b61c92ef-cfc2-4068-9ef4-bd74e943a80e")
+		(property "Reference" "J1"
+			(at 261.62 213.3599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x06_Socket"
+			(at 261.62 215.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
+			(at 260.35 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 260.35 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated"
+			(at 260.35 213.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cabb5d6-9574-402a-b38f-99a36e1f80f1")
+		)
+		(pin "5"
+			(uuid "a23a483f-7cca-4ba7-b77c-15de4a03815a")
+		)
+		(pin "6"
+			(uuid "bb37306e-5f8a-4872-8cad-21fd424dbbee")
+		)
+		(pin "3"
+			(uuid "68c200ac-d476-456c-a2bc-615f12857960")
+		)
+		(pin "2"
+			(uuid "49f4e93f-7bd8-45c9-bfb0-7a37e4c08da5")
+		)
+		(pin "4"
+			(uuid "1864d604-c8d7-4c60-98c6-9e5c78bf7fd0")
+		)
+		(instances
+			(project "Home-Automation"
+				(path "/42484c66-2551-468e-afff-f95bed213ed7"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148WS")
 		(at 49.53 149.86 270)
 		(unit 1)
@@ -17096,6 +17663,142 @@
 			(project "Home-Automation"
 				(path "/42484c66-2551-468e-afff-f95bed213ed7"
 					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148WS")
+		(at 60.96 204.47 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb5ec642-a7db-49ad-a4b8-ca86a6dfb056")
+		(property "Reference" "D6"
+			(at 54.61 204.978 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1N4148WS"
+			(at 58.42 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 56.515 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+			(at 60.96 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
+			(at 60.96 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 60.96 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 60.96 204.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 60.96 204.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 60.96 204.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 60.96 204.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43b5daf3-458c-4a0e-94fd-340d0d119b45")
+		)
+		(pin "2"
+			(uuid "92ec4a00-dbb5-41e0-8bc8-72bf763891c2")
+		)
+		(instances
+			(project "Home-Automation"
+				(path "/42484c66-2551-468e-afff-f95bed213ed7"
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -17756,7 +18459,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 163.83 245.11 0)
+		(at 165.1 245.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17767,7 +18470,7 @@
 		(fields_autoplaced yes)
 		(uuid "c2b16e11-c9e9-4dd2-993a-2c2ab22416c1")
 		(property "Reference" "#PWR019"
-			(at 163.83 248.92 0)
+			(at 165.1 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17778,7 +18481,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 163.83 240.03 0)
+			(at 165.1 240.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17788,7 +18491,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 245.11 0)
+			(at 165.1 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17799,7 +18502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 245.11 0)
+			(at 165.1 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17810,7 +18513,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 163.83 245.11 0)
+			(at 165.1 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19569,132 +20272,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x06_Socket")
-		(at 260.35 213.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f85e9007-9996-4853-82df-38419e4a5a48")
-		(property "Reference" "J1"
-			(at 261.62 213.3599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x06_Socket"
-			(at 264.922 225.552 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical"
-			(at 260.35 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 260.35 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 260.35 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" ""
-			(at 260.35 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 260.35 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 260.35 213.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "6"
-			(uuid "15ab0035-e7dc-4991-8a87-bbdc480efd7e")
-		)
-		(pin "2"
-			(uuid "f2213159-2f4f-441b-9bd6-750020a8db25")
-		)
-		(pin "5"
-			(uuid "7842b51d-85c7-4fe9-bdf1-4cc626bf88b3")
-		)
-		(pin "4"
-			(uuid "54dd0de4-8cb6-4232-982e-541533dfb97b")
-		)
-		(pin "3"
-			(uuid "9e7a2b1b-9dce-499b-8663-cacfe771189a")
-		)
-		(pin "1"
-			(uuid "09cc06f3-97d8-49aa-afd6-f3f786731cd4")
-		)
-		(instances
-			(project "Home-Automation"
-				(path "/42484c66-2551-468e-afff-f95bed213ed7"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Converter_ACDC:HLK-5M05")
 		(at 367.03 40.64 0)
 		(unit 1)
@@ -19885,6 +20462,142 @@
 			(project "Home-Automation"
 				(path "/42484c66-2551-468e-afff-f95bed213ed7"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148WS")
+		(at 165.1 254 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fecd39e0-7443-49d2-aa0a-cb462915c5f9")
+		(property "Reference" "D9"
+			(at 158.75 254.508 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1N4148WS"
+			(at 162.56 251.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323_HandSoldering"
+			(at 160.655 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+			(at 165.1 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
+			(at 165.1 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 165.1 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 165.1 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 165.1 254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 165.1 254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 165.1 254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "972d76eb-56ec-49f7-b008-1f90edc95000")
+		)
+		(pin "2"
+			(uuid "71e864f8-2379-4d7a-be2c-34b486f47b6d")
+		)
+		(instances
+			(project "Home-Automation"
+				(path "/42484c66-2551-468e-afff-f95bed213ed7"
+					(reference "D9")
 					(unit 1)
 				)
 			)
