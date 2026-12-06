@@ -7,7 +7,7 @@ Today it only reads switches and drives relays. Later it will talk over **Wi-Fi 
 > **Safety:** this board has 230V AC on it. Never touch it while it is plugged in.
 > Never connect a USB-UART adapter while the board is on mains. Flash it with mains disconnected.
 
-*Last updated: 6 Dec 2026 (latest Gerber export, BOM and board pictures).*
+*Last updated: 6 Dec 2026 (Gerber export 12:32, BOM, board pictures and known issues).*
 
 ---
 
@@ -196,7 +196,7 @@ Prices change, so check the links before ordering.
 
 ## 9. Roadmap
 
-> **Known issues:** the PCB still has some low clearance spots between Neutral and low-voltage tracks. They are listed with X,Y positions in [KNOWN_ISSUES.txt](KNOWN_ISSUES.txt). Pictures with the spots circled: `images/problems-top.png`, `images/problems-bottom.png`.
+> **Known issues:** the PCB still has some low clearance spots between Neutral and low-voltage tracks (the worst is 0.8 mm; 3 mm or more is needed). They are listed with X,Y positions in [KNOWN_ISSUES.txt](KNOWN_ISSUES.txt). Pictures with the spots circled: `images/problems-top.png`, `images/problems-bottom.png`.
 
 - [x] Schematic and PCB layout
 - [x] Gerber files (latest export 6 Dec 2026)
